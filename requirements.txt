@@ -1,0 +1,8 @@
+langgraph
+langchain_core
+langchain_community
+langchain_openai
+typing_extensions
+typing
+python-dotenv
+
